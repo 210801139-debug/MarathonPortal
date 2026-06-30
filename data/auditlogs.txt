@@ -1,0 +1,5 @@
+timestamp,action,details
+2026-06-30T22:42:04.784226700 | EMAIL_ATTEMPT | Verification email attempt 1 for runner1@yahoo.com
+2026-06-30T22:42:04.799230 | EMAIL_ATTEMPT | Verification email attempt 2 for runner1@yahoo.com
+2026-06-30T22:42:04.800230100 | EMAIL_ATTEMPT | Verification email attempt 3 for runner1@yahoo.com
+2026-06-30T22:42:04.801230200 | EMAIL_SENT | Verification email status for runner1@yahoo.com

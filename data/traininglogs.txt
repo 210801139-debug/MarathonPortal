@@ -1,0 +1,1 @@
+id,userId,date,distance,duration

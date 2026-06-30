@@ -1,0 +1,1 @@
+id,userId,raceId,status,pointsCharged
